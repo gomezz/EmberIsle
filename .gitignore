@@ -1,0 +1,29 @@
+# Unity recreates these
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Built games
+/[Bb]uild/
+/[Bb]uilds/
+*.app
+*.dmg
+
+# Old copies and test pictures (history lives in Git now)
+/Backups/
+/Screenshots/
+
+# Code editor files, also recreated
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+.idea/
+.vs/
+
+.DS_Store
